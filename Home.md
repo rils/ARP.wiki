@@ -1,5 +1,7 @@
 # ARP- Android Record N Play.
 
+![](https://raw.githubusercontent.com/rils/ARP/master/arp1.PNG)
+
 ## What is ARP?
 
 ARP- Android Record N Play. Simple java tool helps to record android touchscreen/touchkey/homebutton/powerbutton events and can playback. 
@@ -17,12 +19,23 @@ The event <type code value> are converted to decimal and send back to `/dev/inpu
 
 ![](https://raw.githubusercontent.com/rils/ARP/master/senevent_diff.PNG)
 
-### before modification
+**default sendevent**
 
 `sendevent /dev/input/event1  3 47 0`
+
 `sendevent /dev/input/event1  3 57 13578`
+
 `sendevent /dev/input/event1  1 330 1`
+
 `sendevent /dev/input/event1  1 325 1`
 
+**Modified sendevent**
+
+`/data/local/tmp/mysendevent /dev/input/event1  3 47 0 3 57 13578 1 330 1 1 325 1`
 
 
+## How it helps?
+
+* Some instant ui testing.
+* repeated pattern app ui testing.
+* No coding required!

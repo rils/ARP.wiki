@@ -5,6 +5,24 @@
 ARP- Android Record N Play. Simple java tool helps to record android touchscreen/touchkey/homebutton/powerbutton events and can playback. 
 ## How it works ?
 
-ARP captures events from `/dev/input/<inpu_file>` for corresponding device and redirects to a file.For this arp uses `adb shell getevent` to capture events. The event <type code value> are converted to decimal and send back to `/dev/input/<inpu_file>` using `adb shell sendevent`. But default `sendevent` utility opens the device file for each "type code value" triplet. This makes playback extremely slow if there are a series of events. ARP uses a modified sendevent utility which accepts as much `type code value` triplets and open device file at once and close after write.Below is the diff of sendevent.c . The original sendevent.c is found at https://android.googlesource.com/platform/system/core/+/android-5.0.0_r2/toolbox/sendevent.c.
-**sendevent.c diff**
-![sendevent.c diff](ARP/senevent_diff.PNG)
+### Recording-
+ARP captures events from `/dev/input/<inpu_file>` for corresponding device and redirects to a file.For this arp uses `adb shell getevent` to capture events. 
+
+### Playback-
+The event <type code value> are converted to decimal and send back to `/dev/input/<inpu_file>` using `adb shell sendevent`. But default `sendevent` utility opens the device file for each "type code value" triplet. This makes playback extremely slow if there are a series of events. ARP uses a modified sendevent utility which accepts as much `type code value` triplets and open device file at once and close after write.Below is the diff of sendevent.c . The original sendevent.c is found at https://android.googlesource.com/platform/system/core/+/android-5.0.0_r2/toolbox/sendevent.c.
+
+
+**sendevent.c diff, Original on right side**
+
+
+![](https://raw.githubusercontent.com/rils/ARP/master/senevent_diff.PNG)
+
+### before modification
+
+`sendevent /dev/input/event1  3 47 0`
+`sendevent /dev/input/event1  3 57 13578`
+`sendevent /dev/input/event1  1 330 1`
+`sendevent /dev/input/event1  1 325 1`
+
+
+

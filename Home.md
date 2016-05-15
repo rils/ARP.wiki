@@ -44,3 +44,11 @@ This also takes care of delay between touch events by checking kernel timestamp 
 * Some instant ui testing.
 * repeated pattern app ui testing.
 * No coding required!
+
+## How to Run?
+
+Download ARP, unzip and open [arp.jar](https://github.com/rils/ARP/blob/master/bin/com/ours/tester/arp.jar). 
+
+Next is pretty straight forward.
+
+Thanks~

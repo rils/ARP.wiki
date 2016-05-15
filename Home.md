@@ -16,7 +16,7 @@ The event <type code value> are converted to decimal and send back to `/dev/inpu
 
  ARP uses a modified sendevent utility which accepts as much `type code value` triplets and open device file at once and close after write.Below is the diff of sendevent.c . The original sendevent.c is found at https://android.googlesource.com/platform/system/core/+/android-5.0.0_r2/toolbox/sendevent.c.
 
-This also takes care of delay between touch events by checking kernel timestamp diff.
+ARP also inserts delay between touch events by checking kernel timestamp diff of each events.
 
 
 **sendevent.c diff, Original on right side**

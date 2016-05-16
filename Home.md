@@ -12,7 +12,7 @@ ARP- Android Record N Play. Simple java tool helps to record android touchscreen
 ARP captures events from `/dev/input/<input_file>` for corresponding device and redirects to a file.For this arp uses `adb shell getevent` to capture events. 
 
 ### Playback-
-The event <type code value> are converted to decimal and send back to `/dev/input/<inpu_file>` using `adb shell sendevent`. But default `sendevent` utility opens the device file for each "type code value" triplet. This makes playback extremely slow if there are a series of events. 
+The events <type code value> are converted to decimal and send back to `/dev/input/<input_file>` using `adb shell sendevent`. But default `sendevent` utility opens the device file for each `"type code value"` triplet. This makes playback extremely slow if there are a series of events. 
 
  ARP uses a modified sendevent utility which accepts as much `type code value` triplets and open device file at once and close after write.Below is the diff of sendevent.c . The original sendevent.c is found at https://android.googlesource.com/platform/system/core/+/android-5.0.0_r2/toolbox/sendevent.c.
 

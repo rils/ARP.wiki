@@ -47,7 +47,7 @@ ARP also inserts delay between touch events by checking kernel timestamp diff of
 
 ## How to Run?
 
-Download ARP, unzip and open [arp.jar](https://github.com/rils/ARP/blob/master/bin/com/ours/tester/arp.jar). 
+Download ARP, unzip and open [arp.jar](https://github.com/rils/ARP/blob/master/bin/com/ours/tester/arp.jar?raw=true). 
 
 Next is pretty straight forward.
 

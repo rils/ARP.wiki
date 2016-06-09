@@ -1,7 +1,7 @@
 # ARP- Android Record N Play.
 
 
-![](https://raw.githubusercontent.com/rils/ARP/master/arp1.PNG)
+![](https://raw.githubusercontent.com/rils/ARP/master/arp.PNG)
 
 ## What is ARP?
 

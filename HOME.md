@@ -52,4 +52,14 @@ Download ARP, Double click. [arp.jar](https://github.com/rils/ARP/blob/master/bi
 
 Next is pretty straight forward.
 
+## How to run your recorded events without this tool?
+
+1. Record your actions as mentioned above.
+2. It will create a timestamp.mel file.
+3. Press play once to verify it is working fine.
+4. It would have created a timestamp.mes file in same location.
+5. Push the timestamp.mes file to any location in your device.eg:-`adb push timestamp.mes /data/local/`
+6. `adb shell sh /data/local/timestamp.mes`
+
+bug:riwan03@gmail.com:enjoy # :) ;
 Thanks~

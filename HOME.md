@@ -60,6 +60,8 @@ Next is pretty straight forward.
 4. It would have created a timestamp.mes file in same location.
 5. Push the timestamp.mes file to any location in your device.eg:-`adb push timestamp.mes /data/local/`
 6. `adb shell sh /data/local/timestamp.mes`
+7. Please note: Run timestamp.mes recorded with same device on same model device. 
+   if you want try in different device, push `/arp_file_location/mysendevent` file to `/data/local/`
 
 bug:riwan03@gmail.com:enjoy # :) ;
 Thanks~

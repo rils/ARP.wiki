@@ -9,7 +9,7 @@ ARP- Android Record N Play. Simple java tool helps to record android touchscreen
 ## How it works ?
 
 ### Recording-
-ARP captures events from `/dev/input/<input_file>` for corresponding device and redirects to a file.For this arp uses `adb shell getevent` to capture events. 
+ARP captures events from input driver(touch,hard key,gpio keys,soft keys) `/dev/input/<input_file>` for corresponding device and redirects to a file.For this arp uses `adb shell getevent` to capture events. 
 
 ### Playback-
 The events <type code value> are converted to decimal and send back to `/dev/input/<input_file>` using `adb shell sendevent`. But default `sendevent` utility opens the device file for each `"type code value"` triplet. This makes playback extremely slow if there are a series of events. 

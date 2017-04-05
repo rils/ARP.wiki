@@ -41,8 +41,8 @@ ARP also inserts delay between touch events by checking kernel timestamp diff of
 
 ## How it helps?
 
-* Some instant ui testing.
-* repeated pattern app ui testing.
+* Instant ui testing.
+* Repeated pattern app ui testing.
 * No coding required!
 
 ## How to Run?
